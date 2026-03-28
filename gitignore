@@ -1,0 +1,7 @@
+# Ignore log files
+Logs/
+*.txt
+
+# Ignore Windows system files
+Thumbs.db
+desktop.ini
